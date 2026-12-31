@@ -22,9 +22,7 @@ At the end of the interview, the application generates a downloadable PDF perfor
 
 ## ✨ Key Features
 
-\<table>
-\<tr>
-\<td width="50%">
+\<table> \<tr> \<td width="50%">
 
 ### 🤖 AI Question Generation
 
@@ -290,10 +288,7 @@ Building this project helped me gain practical experience in:
 
 *MCA Student | Aspiring AI/GenAI Developer*
 
-\<p>
-&#x20; \<a href="[https://github.com/sakshiSelokar08](https://github.com/sakshiSelokar08)">GitHub\</a> |
-&#x20; \<a href="[https://linkedin.com/in/sakshi-selokar-692843393/](https://linkedin.com/in/sakshi-selokar-692843393/)">LinkedIn\</a>
-\</p>
+\<p>   \<a href="[https://github.com/sakshiSelokar08](https://github.com/sakshiSelokar08)">GitHub\</a> |   \<a href="[https://linkedin.com/in/sakshi-selokar-692843393/](https://linkedin.com/in/sakshi-selokar-692843393/)">LinkedIn\</a> \</p>
 
 ---
 
