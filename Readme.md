@@ -265,8 +265,6 @@ Building this project helped me gain practical experience in:
 
 **Sakshi Selokar**
 
-*MCA Student | Aspiring AI/GenAI Developer*
-
 [GitHub](https://github.com/sakshiSelokar08) | [LinkedIn](https://linkedin.com/in/sakshi-selokar-692843393/)
 
 ---
