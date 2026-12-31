@@ -1,53 +1,190 @@
- 
+
+
 # 🎯 AI Interview Simulator
 
-An AI-powered technical interview practice application built using **Python, Streamlit, LangChain, and Google Gemini**.
+\<p align="center">   \<b>Practice Technical Interviews. Improve Your Skills. Get AI-Powered Feedback.\</b> \</p>
 
-The application simulates a technical interview by generating role-based questions, evaluating candidate answers, and providing detailed AI-generated feedback with scores. Candidates can also upload their resumes to receive relevant interview questions and download their final interview report as a PDF.
+\<p align="center">   An intelligent interview preparation application powered by Python, Streamlit, LangChain and Google Gemini. \</p>
 
-## 🚀 Features
+\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Streamlit-Web%20App-red?logo=streamlit](https://img.shields.io/badge/Streamlit-Web%20App-red?logo=streamlit)" />   \<img src="[https://img.shields.io/badge/LLM-Google%20Gemini-4285F4?logo=google](https://img.shields.io/badge/LLM-Google%20Gemini-4285F4?logo=google)" />   \<img src="[https://img.shields.io/badge/LangChain-Integration-green](https://img.shields.io/badge/LangChain-Integration-green)" />   \<img src="[https://img.shields.io/badge/Status-Completed-success](https://img.shields.io/badge/Status-Completed-success)" /> \</p>
 
-- **AI-Generated Interview Questions:** Generates technical questions according to the selected job role, experience level, and difficulty.
-- **Multiple Job Roles:** Supports Python Developer, Data Scientist, Machine Learning Engineer, GenAI Engineer, and Data Analyst.
-- **Experience Levels:** Supports Fresher, 1–2 Years, and 3–5 Years.
-- **Difficulty Selection:** Choose Easy, Medium, or Hard.
-- **Custom Interview Length:** Select between 3 and 10 questions.
-- **Resume-Based Questions:** Upload a PDF resume and receive questions related to your skills, technologies, and projects.
-- **Duplicate Question Detection:** Uses text similarity to avoid repeated questions.
-- **AI Answer Evaluation:** Evaluates answers using a structured scoring rubric.
-- **Detailed Feedback:** Provides strengths, areas to improve, ideal answers, and final feedback.
-- **Score Calculation:** Extracts and validates scores out of 10.
-- **Progress Tracking:** Tracks completed questions during the interview.
-- **PDF Report Download:** Generates a detailed final interview report containing candidate details, scores, questions, answers, and feedback.
-- **Session Management:** Uses Streamlit session state to manage interview progress.
+---
 
-## 🛠️ Tech Stack
+## 📌 About the Project
 
-| Technology | Purpose |
-|---|---|
-| Python | Core programming language |
-| Streamlit | Web application interface |
-| LangChain | LLM integration and prompt management |
-| Google Gemini | AI question generation and answer evaluation |
-| langchain-google-genai | Google Gemini integration |
-| python-dotenv | Environment variable management |
-| PyMuPDF | Extracting text from PDF resumes |
-| ReportLab | Generating PDF interview reports |
-| difflib | Duplicate question detection |
-| Regular Expressions | Text processing and score extraction |
+**AI Interview Simulator** is an AI-powered application designed to help candidates prepare for technical interviews.
+
+It generates personalized interview questions based on the selected job role, experience level, difficulty, and uploaded resume.
+
+Candidates can submit their answers and receive AI-based evaluation, scores, improvement suggestions, and ideal answers.
+
+At the end of the interview, the application generates a downloadable PDF performance report.
+
+## ✨ Key Features
+
+\<table>
+\<tr>
+\<td width="50%">
+
+### 🤖 AI Question Generation
+
+- Generates technical interview questions.
+- Adapts to job roles and experience levels.
+- Supports Easy, Medium and Hard difficulty.
+
+\</td>
+\<td width="50%">
+
+### 📄 Resume-Based Interview
+
+- Upload a PDF resume.
+- Extract resume text using PyMuPDF.
+- Generate questions from resume skills and projects.
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%">
+
+### 🧠 Intelligent Answer Evaluation
+
+- Evaluates technical answers using Gemini.
+- Provides scores out of 10.
+- Gives strengths and improvement suggestions.
+
+\</td>
+\<td width="50%">
+
+### 📊 Performance Report
+
+- Tracks interview progress.
+- Calculates average score.
+- Generates a downloadable PDF report.
+
+\</td>
+\</tr>
+\</table>
+
+### Additional Features
+
+- Five technical job roles.
+- Three experience levels.
+- Custom interview length from 3 to 10 questions.
+- Duplicate question detection.
+- Ideal answers for learning and improvement.
+- Session-based interview management.
+
+## 🛠️ Technology Stack
+
+| Technology    | Usage                                     |
+| ------------- | ----------------------------------------- |
+| Python        | Application development                   |
+| Streamlit     | Interactive web interface                 |
+| Google Gemini | Question generation and answer evaluation |
+| LangChain     | Prompt templates and LLM chains           |
+| PyMuPDF       | Resume PDF text extraction                |
+| ReportLab     | PDF report generation                     |
+| difflib       | Duplicate question detection              |
+| python-dotenv | Environment variable management           |
+
+## 🏗️ Application Architecture
+
+```mermaid
+flowchart TD
+    A[Candidate] --> B[Streamlit Interface]
+    B --> C[Interview Configuration]
+    C --> D{Resume Uploaded?}
+    D -->|Yes| E[PyMuPDF Text Extraction]
+    D -->|No| F[Role-Based Context]
+    E --> G[Interview Engine]
+    F --> G
+    G --> H[LangChain Prompt]
+    H --> I[Google Gemini]
+    I --> J[Generate Interview Question]
+    J --> K[Candidate Submits Answer]
+    K --> L[AI Answer Evaluation]
+    L --> M[Score and Feedback]
+    M --> N[Final Interview Report]
+    N --> O[Download PDF]
+```
+
+## 🔄 How It Works
+
+1. Candidate enters their name.
+2. Uploads a resume (optional).
+3. Selects a job role and experience level.
+4. Chooses interview difficulty and question count.
+5. Starts the AI-powered interview.
+6. Receives a generated technical question.
+7. Submits an answer for evaluation.
+8. Receives an AI-generated score and feedback.
+9. Repeats the process until all questions are completed.
+10. Views and downloads the final interview report.
+
+## 🎓 Supported Interview Roles
+
+| Job Role                  | Experience Levels             |
+| ------------------------- | ----------------------------- |
+| Python Developer          | Fresher, 1–2 Years, 3–5 Years |
+| Data Scientist            | Fresher, 1–2 Years, 3–5 Years |
+| Machine Learning Engineer | Fresher, 1–2 Years, 3–5 Years |
+| GenAI Engineer            | Fresher, 1–2 Years, 3–5 Years |
+| Data Analyst              | Fresher, 1–2 Years, 3–5 Years |
+
+## 📊 AI Evaluation Criteria
+
+Every candidate answer is evaluated using a 10-mark scoring system.
+
+| Criteria                |  Marks |
+| ----------------------- | -----: |
+| Technical Correctness   |      4 |
+| Concept Clarity         |      3 |
+| Example and Explanation |      2 |
+| Communication           |      1 |
+| **Total**               | **10** |
+
+### Feedback includes:
+
+- Technical evaluation.
+- Strengths.
+- Areas to improve.
+- Ideal answer.
+- Final improvement suggestions.
+
+## 🔍 Duplicate Question Detection
+
+To reduce repeated questions, the application uses Python's `SequenceMatcher`.
+
+| Parameter                   | Value                    |
+| --------------------------- | ------------------------ |
+| Similarity Threshold        | 82%                      |
+| Maximum Generation Attempts | 3                        |
+| Comparison                  | Normalized question text |
+
+If a generated question is too similar to a previous question, the system requests another question from Gemini.
 
 ## 📂 Project Structure
 
 ```text
 AI_Interview_Simulator/
 │
-├── app.py                 # Streamlit application
-├── interview_engine.py    # AI interview logic
-├── requirements.txt       # Project dependencies
-├── .env                   # Gemini API configuration
-├── .gitignore             # Files excluded from Git
-└── README.md              # Project documentation
+├── app.py
+├── interview_engine.py
+├── requirements.txt
+├── Dockerfile
+├── .dockerignore
+├── .gitignore
+└── Readme.md
 ```
+
+| File                  | Description                                                     |
+| --------------------- | --------------------------------------------------------------- |
+| `app.py`              | Streamlit application and user interface                        |
+| `interview_engine.py` | Gemini integration, prompts, question generation and evaluation |
+| `requirements.txt`    | Python dependencies                                             |
+| `Dockerfile`          | Docker image configuration                                      |
+| `.dockerignore`       | Files excluded from Docker build context                        |
+| `.gitignore`          | Files excluded from Git                                         |
 
 ## ⚙️ Installation and Setup
 
@@ -57,7 +194,7 @@ AI_Interview_Simulator/
 git clone https://github.com/sakshiSelokar08/AI_Interview_Simulator.git
 ```
 
-### 2. Navigate to the Project Folder
+### 2. Open the Project Directory
 
 ```bash
 cd AI_Interview_Simulator
@@ -69,9 +206,9 @@ cd AI_Interview_Simulator
 python -m venv .venv
 ```
 
-### 4. Activate the Virtual Environment
+### 4. Activate the Environment
 
-For Windows PowerShell:
+**Windows PowerShell:**
 
 ```powershell
 .venv\Scripts\Activate.ps1
@@ -83,20 +220,20 @@ For Windows PowerShell:
 pip install -r requirements.txt
 ```
 
-### 6. Configure Environment Variables
+### 6. Configure Gemini API
 
 Create a `.env` file in the project root directory.
-
-Add your Google Gemini API key and model name:
 
 ```env
 GEMINI_API_KEY=your_gemini_api_key
 GEMINI_MODEL=gemini-2.5-flash
 ```
 
-Replace `your_gemini_api_key` with your own Gemini API key.
+Get your API key from [Google AI Studio](https://aistudio.google.com/).
 
-**Important:** Never upload your `.env` file or expose your API key on GitHub.
+Replace `your_gemini_api_key` with your actual API key.
+
+**Security:** Keep your `.env` file private. Never commit API keys or credentials to GitHub.
 
 ### 7. Run the Application
 
@@ -104,101 +241,62 @@ Replace `your_gemini_api_key` with your own Gemini API key.
 streamlit run app.py
 ```
 
-The application will open in your browser.
+The application will open in your default web browser.
 
-## 🔄 Application Workflow
+## 📄 Sample Interview Report
 
-1. Enter the candidate's name.
-2. Upload a resume in PDF format (optional).
-3. Select the desired job role.
-4. Select the experience level.
-5. Choose the interview difficulty.
-6. Select the number of interview questions.
-7. Click **Start Interview**.
-8. The AI interviewer generates a technical question.
-9. Enter your answer and submit it.
-10. Google Gemini evaluates the answer and provides detailed feedback.
-11. Continue answering until all questions are completed.
-12. View the final interview performance report.
-13. Download the report in PDF format.
+The application generates a PDF report containing:
 
-## 🧠 AI Evaluation System
-
-The application evaluates candidate answers using the following scoring rubric:
-
-| Evaluation Criteria | Marks |
-|---|---:|
-| Technical Correctness | 4 |
-| Concept Clarity | 3 |
-| Example and Explanation | 2 |
-| Communication | 1 |
-| **Total** | **10** |
-
-The AI-generated evaluation report includes:
-
-- Score out of 10.
-- Technical correctness.
-- Concept clarity.
-- Example and explanation.
-- Communication.
-- Strengths.
-- Areas to improve.
-- Ideal answer.
-- Final feedback.
-
-## 🔍 Duplicate Question Detection
-
-The application uses Python's `difflib.SequenceMatcher` to compare newly generated questions with previously asked questions.
-
-- Similarity threshold: 0.82 (82%).
-- Maximum generation attempts: 3.
-- Repeated or highly similar questions are rejected.
-- The system asks Gemini to generate a different question when a duplicate is detected.
-
-## 📄 PDF Interview Report
-
-After completing the interview, candidates can download a PDF report containing:
-
-- Candidate information.
+- Candidate details.
 - Selected job role and experience.
 - Interview difficulty.
-- Number of completed questions.
-- Number of valid evaluations.
+- Questions completed.
+- Valid evaluations.
 - Average score and percentage.
-- Question-wise answers and scores.
-- Detailed AI-generated feedback.
+- Candidate answers.
+- Question-wise AI feedback.
 
-## 🔐 Security and Limitations
+## 🔐 Limitations
 
-- API credentials are stored in the `.env` file.
-- The `.env` file should be excluded from Git using `.gitignore`.
-- Resume text is extracted from uploaded PDF files.
-- The application currently uses Streamlit session state for interview data.
+- Interview data is maintained using Streamlit session state.
 - Previous interview history is not stored in a permanent database.
-- Candidates can download their reports to retain a copy of their interview results.
+- Resume-based questions depend on the readable text extracted from the uploaded PDF.
+- Gemini API access and availability are required for AI operations.
 
-## 📚 Learning Outcomes
+## 🚀 Future Improvements
 
-Through this project, I practiced:
+- Persistent interview history using a database.
+- User authentication and individual profiles.
+- Interview performance analytics and visualizations.
+- More job roles and specialized question categories.
+- Voice-based interview practice.
 
-- Building an AI-powered application using Python and Streamlit.
-- Integrating Google Gemini using LangChain.
-- Designing prompts for question generation and answer evaluation.
-- Extracting text from PDF documents.
-- Implementing duplicate detection using text similarity.
-- Managing application state using Streamlit.
-- Generating PDF reports using ReportLab.
-- Managing API keys through environment variables.
+## 📚 What I Learned
+
+Building this project helped me gain practical experience in:
+
+- Python application development.
+- Generative AI integration using Google Gemini.
+- LangChain prompt engineering.
+- Building interactive applications using Streamlit.
+- PDF text extraction and report generation.
+- Text similarity and duplicate detection.
+- API key management using environment variables.
+- Structuring and documenting an end-to-end AI project.
 
 ## 👩‍💻 Author
 
 **Sakshi Selokar**
 
-AI/GenAI Developer
+*MCA Student | Aspiring AI/GenAI Developer*
 
-- GitHub: [sakshiSelokar08](https://github.com/sakshiSelokar08)
-- LinkedIn: [Sakshi Selokar](https://linkedin.com/in/sakshi-selokar-692843393/)
+\<p>
+&#x20; \<a href="[https://github.com/sakshiSelokar08](https://github.com/sakshiSelokar08)">GitHub\</a> |
+&#x20; \<a href="[https://linkedin.com/in/sakshi-selokar-692843393/](https://linkedin.com/in/sakshi-selokar-692843393/)">LinkedIn\</a>
+\</p>
 
 ---
 
-⭐ If you find this project useful, consider giving it a star!
+\<p align="center">
+&#x20; ⭐ If you find this project useful, consider giving it a star!
+\</p>
