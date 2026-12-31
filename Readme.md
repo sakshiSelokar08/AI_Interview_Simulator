@@ -1,12 +1,14 @@
-
-
 # 🎯 AI Interview Simulator
 
-\<p align="center">   \<b>Practice Technical Interviews. Improve Your Skills. Get AI-Powered Feedback.\</b> \</p>
+**Practice Technical Interviews. Improve Your Skills. Get AI-Powered Feedback.**
 
-\<p align="center">   An intelligent interview preparation application powered by Python, Streamlit, LangChain and Google Gemini. \</p>
+An intelligent interview preparation application powered by Python, Streamlit, LangChain and Google Gemini.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Streamlit-Web%20App-red?logo=streamlit](https://img.shields.io/badge/Streamlit-Web%20App-red?logo=streamlit)" />   \<img src="[https://img.shields.io/badge/LLM-Google%20Gemini-4285F4?logo=google](https://img.shields.io/badge/LLM-Google%20Gemini-4285F4?logo=google)" />   \<img src="[https://img.shields.io/badge/LangChain-Integration-green](https://img.shields.io/badge/LangChain-Integration-green)" />   \<img src="[https://img.shields.io/badge/Status-Completed-success](https://img.shields.io/badge/Status-Completed-success)" /> \</p>
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-red?logo=streamlit)
+![Google Gemini](https://img.shields.io/badge/LLM-Google%20Gemini-4285F4?logo=google)
+![LangChain](https://img.shields.io/badge/LangChain-Integration-green)
+![Status](https://img.shields.io/badge/Status-Completed-success)
 
 ---
 
@@ -22,49 +24,27 @@ At the end of the interview, the application generates a downloadable PDF perfor
 
 ## ✨ Key Features
 
-\<table> \<tr> \<td width="50%">
-
 ### 🤖 AI Question Generation
-
 - Generates technical interview questions.
 - Adapts to job roles and experience levels.
 - Supports Easy, Medium and Hard difficulty.
 
-\</td>
-\<td width="50%">
-
 ### 📄 Resume-Based Interview
-
 - Upload a PDF resume.
 - Extract resume text using PyMuPDF.
 - Generate questions from resume skills and projects.
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%">
-
 ### 🧠 Intelligent Answer Evaluation
-
 - Evaluates technical answers using Gemini.
 - Provides scores out of 10.
 - Gives strengths and improvement suggestions.
 
-\</td>
-\<td width="50%">
-
 ### 📊 Performance Report
-
 - Tracks interview progress.
 - Calculates average score.
 - Generates a downloadable PDF report.
 
-\</td>
-\</tr>
-\</table>
-
 ### Additional Features
-
 - Five technical job roles.
 - Three experience levels.
 - Custom interview length from 3 to 10 questions.
@@ -74,16 +54,16 @@ At the end of the interview, the application generates a downloadable PDF perfor
 
 ## 🛠️ Technology Stack
 
-| Technology    | Usage                                     |
-| ------------- | ----------------------------------------- |
-| Python        | Application development                   |
-| Streamlit     | Interactive web interface                 |
+| Technology | Usage |
+|---|---|
+| Python | Application development |
+| Streamlit | Interactive web interface |
 | Google Gemini | Question generation and answer evaluation |
-| LangChain     | Prompt templates and LLM chains           |
-| PyMuPDF       | Resume PDF text extraction                |
-| ReportLab     | PDF report generation                     |
-| difflib       | Duplicate question detection              |
-| python-dotenv | Environment variable management           |
+| LangChain | Prompt templates and LLM chains |
+| PyMuPDF | Resume PDF text extraction |
+| ReportLab | PDF report generation |
+| difflib | Duplicate question detection |
+| python-dotenv | Environment variable management |
 
 ## 🏗️ Application Architecture
 
@@ -121,28 +101,27 @@ flowchart TD
 
 ## 🎓 Supported Interview Roles
 
-| Job Role                  | Experience Levels             |
-| ------------------------- | ----------------------------- |
-| Python Developer          | Fresher, 1–2 Years, 3–5 Years |
-| Data Scientist            | Fresher, 1–2 Years, 3–5 Years |
+| Job Role | Experience Levels |
+|---|---|
+| Python Developer | Fresher, 1–2 Years, 3–5 Years |
+| Data Scientist | Fresher, 1–2 Years, 3–5 Years |
 | Machine Learning Engineer | Fresher, 1–2 Years, 3–5 Years |
-| GenAI Engineer            | Fresher, 1–2 Years, 3–5 Years |
-| Data Analyst              | Fresher, 1–2 Years, 3–5 Years |
+| GenAI Engineer | Fresher, 1–2 Years, 3–5 Years |
+| Data Analyst | Fresher, 1–2 Years, 3–5 Years |
 
 ## 📊 AI Evaluation Criteria
 
 Every candidate answer is evaluated using a 10-mark scoring system.
 
-| Criteria                |  Marks |
-| ----------------------- | -----: |
-| Technical Correctness   |      4 |
-| Concept Clarity         |      3 |
-| Example and Explanation |      2 |
-| Communication           |      1 |
-| **Total**               | **10** |
+| Criteria | Marks |
+|---|---:|
+| Technical Correctness | 4 |
+| Concept Clarity | 3 |
+| Example and Explanation | 2 |
+| Communication | 1 |
+| **Total** | **10** |
 
-### Feedback includes:
-
+### Feedback Includes
 - Technical evaluation.
 - Strengths.
 - Areas to improve.
@@ -153,11 +132,11 @@ Every candidate answer is evaluated using a 10-mark scoring system.
 
 To reduce repeated questions, the application uses Python's `SequenceMatcher`.
 
-| Parameter                   | Value                    |
-| --------------------------- | ------------------------ |
-| Similarity Threshold        | 82%                      |
-| Maximum Generation Attempts | 3                        |
-| Comparison                  | Normalized question text |
+| Parameter | Value |
+|---|---|
+| Similarity Threshold | 82% |
+| Maximum Generation Attempts | 3 |
+| Comparison | Normalized question text |
 
 If a generated question is too similar to a previous question, the system requests another question from Gemini.
 
@@ -175,14 +154,14 @@ AI_Interview_Simulator/
 └── Readme.md
 ```
 
-| File                  | Description                                                     |
-| --------------------- | --------------------------------------------------------------- |
-| `app.py`              | Streamlit application and user interface                        |
+| File | Description |
+|---|---|
+| `app.py` | Streamlit application and user interface |
 | `interview_engine.py` | Gemini integration, prompts, question generation and evaluation |
-| `requirements.txt`    | Python dependencies                                             |
-| `Dockerfile`          | Docker image configuration                                      |
-| `.dockerignore`       | Files excluded from Docker build context                        |
-| `.gitignore`          | Files excluded from Git                                         |
+| `requirements.txt` | Python dependencies |
+| `Dockerfile` | Docker image configuration |
+| `.dockerignore` | Files excluded from Docker build context |
+| `.gitignore` | Files excluded from Git |
 
 ## ⚙️ Installation and Setup
 
@@ -288,10 +267,8 @@ Building this project helped me gain practical experience in:
 
 *MCA Student | Aspiring AI/GenAI Developer*
 
-\<p>   \<a href="[https://github.com/sakshiSelokar08](https://github.com/sakshiSelokar08)">GitHub\</a> |   \<a href="[https://linkedin.com/in/sakshi-selokar-692843393/](https://linkedin.com/in/sakshi-selokar-692843393/)">LinkedIn\</a> \</p>
+[GitHub](https://github.com/sakshiSelokar08) | [LinkedIn](https://linkedin.com/in/sakshi-selokar-692843393/)
 
 ---
 
-\<p align="center">
-&#x20; ⭐ If you find this project useful, consider giving it a star!
-\</p>
+⭐ If you find this project useful, consider giving it a star!
