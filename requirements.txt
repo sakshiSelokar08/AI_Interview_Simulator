@@ -1,0 +1,8 @@
+#python libraries
+
+langchain-google-genai
+langchain-core
+streamlit
+python-dotenv
+PyMuPDF
+reportlab
